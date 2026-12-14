@@ -1,4 +1,27 @@
-# Inkline: Styled Email Subjects
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/logo-dark.svg">
+    <img src="assets/brand/logo-light.svg" alt="Inkline" width="278">
+  </picture>
+</p>
+
+<p align="center"><b>Bold, italic, script and 14 more Unicode styles for email subjects and any text box.</b></p>
+
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/inkline-styled-email-subj/gfdbcnjbkpleenpfbkdedogjdlbpignb"><img alt="Chrome Web Store install" src="https://img.shields.io/badge/Chrome%20Web%20Store-install-4285F4?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <img alt="Chrome MV3" src="https://img.shields.io/badge/Chrome-MV3-ec4899?style=flat-square">
+  <img alt="styles 17" src="https://img.shields.io/badge/styles-17-ec4899?style=flat-square">
+  <a href="PRIVACY.md"><img alt="data collected none" src="https://img.shields.io/badge/data%20collected-none-831843?style=flat-square"></a>
+  <a href="LICENSE"><img alt="license MIT" src="https://img.shields.io/badge/license-MIT-831843?style=flat-square"></a>
+</p>
+
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/inkline-styled-email-subj/gfdbcnjbkpleenpfbkdedogjdlbpignb">Chrome Web Store</a> ·
+  <a href="#features">Features</a> ·
+  <a href="#try-it-locally">Try it locally</a> ·
+  <a href="PRIVACY.md">Privacy</a> ·
+  <a href="#limits">Limits</a>
+</p>
 
 Chrome extension that styles email subject lines (and any text box) with Unicode: bold, italic, underline, strikethrough, double struck, squares, bubbles, script, fraktur, small caps, monospace, fullwidth. 17 styles, all free, no data collected.
 
